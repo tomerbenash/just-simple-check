@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Data files
+*.csv
+*.xlsx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
